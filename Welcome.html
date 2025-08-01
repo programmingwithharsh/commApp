@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+    <script>
+        console.log(window);
+
+        function redirect(path) {
+            window.location.href = path;
+        }
+    </script>
+</head>
+
+<body>
+    <h1>Welcome to Users Module</h1>
+    <p>Existing Users</p>
+    <button onclick="redirect('./Login.html')">Login</button>
+    <a href="./Login.html">Login</a>
+    <p>New Users</p>
+    <button onclick="redirect('./Register.html')">Register</button>
+    <a href="./Register.html">Register</a>
+</body>
+
+</html>

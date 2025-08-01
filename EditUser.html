@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="./css/bootstrap.css" rel="stylesheet">
+    <script>
+        alert(window.location.href)
+        /*
+            1. Take id from url for example use this window.location.href, use split function to convert string into array and take id
+            2. Take users from localstorage - use localstorage getItem function 
+            3. Filter users based on id and store in a variable for example userInfo below
+            4. Update html form value for example document.getElementById("updatedFullname").value = userInfo.fullname;
+        */
+
+        function updateUser() {
+            // write logic to update users localstorage and redirect to userlist page
+            /*
+                1. get users from localstorage 
+                2. filter users localstorage based on id 
+                3. update users localstorage variable 
+                4. set users localstorage item
+            */
+            return true;
+        }
+    </script>
+</head>
+
+<body>
+    <div class="container mt-4">
+        <h1>Edit User Information</h1>
+        <div class="row">
+            <div class="col-xxl-6">
+                <form action="./UserList.html" method="get" onsubmit="return updateUser()">
+                    Fullname <input class="form-control" type="text" id="updatedFullname">
+                    Email <input class="form-control" type="email" id="updatedEmail">
+                    <input type="submit" value="Save" class="mt-2 btn btn-primary">
+                </form>
+            </div>
+        </div>
+    </div>
+    <script>
+        let userInfo = {
+            fullname: "Ashwin",
+            email: "Ashwin@gmail.com"
+        }
+
+        document.getElementById("updatedFullname").value = userInfo.fullname;
+        document.getElementById("updatedEmail").value = userInfo.email;
+    </script>
+
+</body>
+
+</html>
